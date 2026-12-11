@@ -87,6 +87,7 @@ const MODEL_MAPPING = {
   'muse-glimmer': 'meta/muse-glimmer-30b',
   'google-light': 'google/gemma-4-31b-it',
   'm3': 'minimaxai/minimax-m3.1-flash',
+  'kimi-k3.1-pro': 'kimi-k3.1-pro',
   'google-lighter': 'poolside/laguna-xs-2.1' // was google/gemma-3-4b-it
   
 };
